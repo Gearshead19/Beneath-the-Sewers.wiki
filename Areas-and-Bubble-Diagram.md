@@ -36,9 +36,10 @@ The player will need to change the water level in this room to be able to swim t
 # Water Ways
 
 ### Narrative  
+The sewer carries waste through these water ways to drain them in the Draining Room. Various water ways go throughout the sewers. Monster have taken home here as well to hunt unsuspected victims.
 
 ### Gameplay  
-
+The player will need to navigate their way through the water ways from fighting monsters to using the debris to go from one place to another. Secrets will be in this area if the player takes the time to broad debris and fight against the flowing water.
 
 # Underground Aqueduct
 
