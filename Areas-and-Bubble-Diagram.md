@@ -27,8 +27,10 @@ Switches in this room can be used to change the water level in the Pump Well Roo
 # Pump Well Room
 
 ### Narrative  
+This room houses reserve water that is used to pump water into the water ways to clean and push debris from blocking them. Water level is this room can be changed from the Motor Room.
 
-### Gameplay  
+### Gameplay
+The player will need to change the water level in this room to be able to swim to different water ways. Swarmer enemies will be a plenty is this room. Ammo will be in this room, secret will also be in this room if player takes time to mess around with water levels.  
 
 
 # Water Ways
