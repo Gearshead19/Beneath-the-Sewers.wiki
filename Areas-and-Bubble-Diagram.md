@@ -44,9 +44,10 @@ The player will need to navigate their way through the water ways from fighting 
 # Underground Aqueduct
 
 ### Narrative  
+Beneath the Sewers lays the old remnants of an aqueduct that was used for transferring water from one place to another. This eerie aqueduct seems to have dried out but might house the secret of why the monsters have started appearing. 
 
 ### Gameplay  
-
+The player will need to fight some stronger enemies in this area as they make their way towards the levels boss. Secret will be here that will give the player the Rocket Launcher.
 
 # Ground Zero 
 
