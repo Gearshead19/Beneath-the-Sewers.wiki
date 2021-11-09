@@ -18,8 +18,10 @@ This room houses a couple encounters with easy enemies. The player will be able 
 # Motor Room
 
 ### Narrative 
+Overlooks the Pumping Well Room. This is where all the Sewer's pumping drains get their power. Monster's have taking a liking to this room as its warm and dry compared to the other parts of the Sewer.
 
 ### Gameplay 
+Switches in this room can be used to change the water level in the Pump Well Room. Enemies will also be in this room trying to hinder the player. Ammo can be also found in this room, also a Railgun weapon.
 
 
 # Pump Well Room
