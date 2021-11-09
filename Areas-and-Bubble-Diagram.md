@@ -10,9 +10,10 @@ The starting room the player will spawn in. No enemies will be in this starting 
 # Sewage Draining Room
 
 ### Narrative  
+This round room contains a big hole in the center of it that allows sewage to run into the lower parts of the sewers. All water ways lead into the big drain. 
 
 ### Gameplay 
-
+This room houses a couple encounters with easy enemies. The player will be able to find health in the room, they can save it, as they will be revisiting this room during the level progression. 
 
 # Motor Room
 
