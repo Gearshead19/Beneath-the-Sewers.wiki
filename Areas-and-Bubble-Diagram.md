@@ -52,5 +52,7 @@ The player will need to fight some stronger enemies in this area as they make th
 # Ground Zero 
 
 ### Narrative  
+The lowest part of the aqueduct where the air tastes like blood. The source of the monsters appearing is here, ready to ascend to the surface and feed... unless you can stop it of course.
 
 ### Gameplay 
+The player will fight the levels boss here, ammo pick ups and health will be in this room during the boss fight. Some lower ranked enemies will also appear to assist the boss. 
