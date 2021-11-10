@@ -4,7 +4,7 @@ Welcome to the Quake-Single-Player-Map wiki!
 
 2. [Enemies](https://github.com/Gearshead19/Quake-Single-Player-Map/wiki/Enemies)
 
-3. [Areas](https://github.com/Gearshead19/Quake-Single-Player-Map/wiki/Areas-and-Bubble-Diagram)
+3. [Areas](https://github.com/Gearshead19/Quake-Single-Player-Map/wiki/Areas)
 
 4. [Bubble Diagram](https://github.com/Gearshead19/Quake-Single-Player-Map/wiki/Bubble-Diagram)
 
