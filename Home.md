@@ -6,6 +6,8 @@ Welcome to the Quake-Single-Player-Map wiki!
 
 3. [Areas](https://github.com/Gearshead19/Quake-Single-Player-Map/wiki/Areas-and-Bubble-Diagram)
 
+4. [Bubble Diagram](https://github.com/Gearshead19/Quake-Single-Player-Map/wiki/Bubble-Diagram)
+
 
 
 
