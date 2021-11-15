@@ -8,6 +8,8 @@ Welcome to the Quake-Single-Player-Map wiki!
 
 4. [Bubble Diagram](https://github.com/Gearshead19/Quake-Single-Player-Map/wiki/Bubble-Diagram)
 
+5. [Topdown and Gameplay Walkthrough](https://github.com/Gearshead19/Beneath-the-Sewers/wiki/Topdown-and-Gameplay-Walkthrough)
+
 
 
 
