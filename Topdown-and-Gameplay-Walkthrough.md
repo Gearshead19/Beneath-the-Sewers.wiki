@@ -11,15 +11,15 @@ Topdown views of areas of the level and walkthroughs for each part.
 # Motor Rooms
 ### Motor Room 1
 ![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/MotorRoom1Overview.jpg)
-1 - 
-2 - 
-3 - 
-4 - 
-5 - 
-6 - 
-7 - 
-8 - 
-9 - 
+1. Player enters the room, Door behind them shuts close. Cannot go back through Door.
+2. Player can pick up weapon, doing so will aggro enemy that's looking away from weapon.
+3. Player can head straight for the stairs, if enemy sees player, will attack. 
+4. Player can either grab ammo or engage the enemy defending the Switch. 
+5. Player can press Switch that will raise water level in the Pump Well Room (Needed to advance level).
+6. Player can grab health, or engage with enemy moving along stairs.
+7. Player can go to the stair case leading out of room. Enemy can be engaged on stairs or leading them into room.
+8. If player explores room, they can pick up armor behind the engines.
+9. Player can exit room from stairs or re-enter room if the forgot something.   
 
 ### Motor Room 2
 ![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/MotorRoom2Overview.jpg)
