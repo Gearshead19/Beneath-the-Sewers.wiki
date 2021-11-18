@@ -36,6 +36,7 @@ Topdown views of areas of the level and walkthroughs for each part.
 
 ### Pump Well Floor 2
 ![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/PumpWellRoomF2Overview.jpg)
+
 3. Player will swim up to surface of water where they can now head towards the ledge. Enemies above water will attack upon viewing player.
 
 4. Enemies guarding this area will attack player on sight. Player can head into Motor Room 2 to change water level to advance upwards. Health Pick Up here as well. 
