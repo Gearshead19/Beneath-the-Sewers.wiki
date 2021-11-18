@@ -28,7 +28,17 @@ Topdown views of areas of the level and walkthroughs for each part.
 ![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/MotorRoom3Overview.jpg)
 
 # Pump Well Room
+### Pump Well Floor 1
+![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/PumpWellRoomF1Overview.jpg)
 
+### Pump Well Floor 2
+![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/PumpWellRoomF2Overview.jpg)
+
+### Pump Well Floor 3
+![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/PumpWellRoomF3Overview.jpg)
+
+### Pump Well Floor 4
+![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/PumpWellRoomF4Overview.jpg)
 
 
 # Underground Aqueduct
