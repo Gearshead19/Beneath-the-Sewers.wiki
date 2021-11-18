@@ -44,8 +44,18 @@ Topdown views of areas of the level and walkthroughs for each part.
 ### Pump Well Floor 3
 ![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/PumpWellRoomF3Overview.jpg)
 
+5. Player will surface from water. They can choose to go to the northern ledge or the southern ledge.
+
+6. The Player can pick up a Grenade Launcher. Enemies will be guarding weapon, will attack the player on sight. 
+
+7. Enemies guarding this area will attack the player on sight. Ammo can be picked up here. Player will need to enter Motor Room 3 to increase water level to advance upwards towards the Pump Well's exit. 
+
 ### Pump Well Floor 4
 ![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/PumpWellRoomF4Overview.jpg)
+
+8. The Player will surface from the water, player can head to ledge. 
+
+9. The player will have to face a Shambler and two Death Knights before they can exit the Pump Well. the player can use the cover to avoid attacks from the Shambler as well as bait the Death Knights away from the Shambler. Ammo can also be picked up here. Health pickup also in center of room, risky to pick up without planning. 
 
 
 # Underground Aqueduct
