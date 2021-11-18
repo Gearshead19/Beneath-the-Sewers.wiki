@@ -30,6 +30,8 @@ Topdown views of areas of the level and walkthroughs for each part.
 # Pump Well Room
 ### Pump Well Floor 1
 ![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/PumpWellRoomF1Overview.jpg)
+1. Player enters room, player can return to previous room if water level wasn't changed yet. When water level is changed first door will lock. 
+2. Player can jump down into water below and pick up Armor/Ammo. Enemies will attack the player if sighted. Rotfish greater threat when in swarms.
 
 ### Pump Well Floor 2
 ![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/PumpWellRoomF2Overview.jpg)
