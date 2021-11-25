@@ -23,3 +23,14 @@ Hard Jump Length = 128 Quake units
 Max Stair = 16 Quak units
 
 Walkable gaps = 32 Quake units
+
+
+![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/Metric'sStairsJumpRamp.PNG)
+(^Stairs and Jump Distance Metrics^)
+![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/Metric'sCover.PNG)
+(^Cover Height Metrics^)
+
+
+# Enemy Test Metrics
+![](https://github.com/Gearshead19/Beneath-the-Sewers/blob/main/Images/EnemySwarm.PNG)
+(^Rotfish placement will have them swarm the player.^)
