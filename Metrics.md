@@ -1,5 +1,7 @@
 These are the Metrics I used when designing my level. 
 
+# Level Metrics
+
 Minimum Path = 128 Quake units
 
 Half Cover Height = 32 Quake units
