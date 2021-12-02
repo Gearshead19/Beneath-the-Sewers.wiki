@@ -12,6 +12,7 @@ Welcome to the Quake-Single-Player-Map wiki!
 
 6. [Metrics](https://github.com/Gearshead19/Beneath-the-Sewers/wiki/Metrics)
 
+7. [Greybox](https://github.com/Gearshead19/Beneath-the-Sewers/wiki/Greybox)
 
 
 
