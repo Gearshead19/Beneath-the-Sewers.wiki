@@ -14,6 +14,8 @@ Welcome to the Quake-Single-Player-Map wiki!
 
 7. [Greybox](https://github.com/Gearshead19/Beneath-the-Sewers/wiki/Greybox)
 
+8. [Gameplay](https://github.com/Gearshead19/Beneath-the-Sewers/wiki/Gameplay)
+
 
 
 
