@@ -1,1 +1,1 @@
-Blah blah blah
+Blah blah blah Gameplay Video Coming Soon.
