@@ -18,6 +18,8 @@ Welcome to the Quake-Single-Player-Map wiki!
 
 9. [Playtest1](https://github.com/Gearshead19/Beneath-the-Sewers/wiki/Playtest-1)
 
+10. [Lighting and Textures](https://github.com/Gearshead19/Beneath-the-Sewers/wiki/Lighting-and-Textures)
+
 
 
 
