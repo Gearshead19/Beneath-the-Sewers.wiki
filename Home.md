@@ -16,6 +16,8 @@ Welcome to the Quake-Single-Player-Map wiki!
 
 8. [Gameplay](https://github.com/Gearshead19/Beneath-the-Sewers/wiki/Gameplay)
 
+9. [Playtest1](https://github.com/Gearshead19/Beneath-the-Sewers/wiki/Playtest-1)
+
 
 
 
