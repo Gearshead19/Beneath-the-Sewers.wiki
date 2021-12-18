@@ -22,6 +22,8 @@ Welcome to the Quake-Single-Player-Map wiki!
 
 11. [Playtest 2](https://github.com/Gearshead19/Beneath-the-Sewers/wiki/Playtest-2)
 
+12. [Video Walkthrough - Final Version](https://github.com/Gearshead19/Beneath-the-Sewers/wiki/Final-Playtest-Walkthrough)
+
 
 
 # Others
